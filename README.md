@@ -36,6 +36,7 @@
 ## OUTPUT :
 
 <img width="1890" height="788" alt="image" src="https://github.com/user-attachments/assets/fbd65825-1cf0-4765-ba03-79afbf740d04" />
+<img width="1912" height="797" alt="image" src="https://github.com/user-attachments/assets/a0509d56-cff2-4aec-b825-a79c1b54327d" />
 
 ### Name:DHANUSHYA E
 ### Register Number:26018411\212226040107
